@@ -1,0 +1,23 @@
+
+{
+    "1": {
+        "mcq": "What is machine learning?",
+        "options": {
+            "a": "A type of computer hardware",
+            "b": "A method that allows computers to learn from data",
+            "c": "A programming language",
+            "d": "An operating system"
+        },
+        "correct": "b"
+    },
+    "2": {
+        "mcq": "Which of the following is an example of supervised learning?",
+        "options": {
+            "a": "Clustering",
+            "b": "Dimensionality reduction",
+            "c": "Classification",
+            "d": "Random search"
+        },
+        "correct": "c"
+    }
+}
