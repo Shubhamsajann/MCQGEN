@@ -1,5 +1,8 @@
-gemini
+langchain-google-genai
 langchain
 streamlit
 python-dotenv
 PyPDF2
+Pandas
+
+-e .

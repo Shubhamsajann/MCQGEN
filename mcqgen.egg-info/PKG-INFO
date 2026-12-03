@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: mcqgen
+Version: 0.0.1
+Summary: MCQ Generator using Gemini and LangChain
+Author: Shubham
+Requires-Python: >=3.10
+Requires-Dist: langchain
+Requires-Dist: langchain-google-genai
+Requires-Dist: streamlit
+Requires-Dist: python-dotenv
+Requires-Dist: PyPDF2
+Requires-Dist: pandas
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
